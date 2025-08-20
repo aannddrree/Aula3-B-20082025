@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/andreluizdasilva/Documents/LinguagemC/Aula3-B/output/ex2'
+relocations:     []
+...
